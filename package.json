@@ -11,7 +11,7 @@
   "author": "Jonathan Face",
   "license": "MIT",
   "devDependencies": {
-    "@babel/cli": "^7.8.3",
+    "@babel/cli": "^8.1.8",
     "@babel/core": "^7.29.20",
     "@babel/preset-env": "^7.8.3",
     "@babel/preset-react": "^7.8.3",
